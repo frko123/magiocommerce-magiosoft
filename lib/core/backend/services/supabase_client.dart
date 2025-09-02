@@ -1,6 +1,6 @@
 // lib/backend/supabase/supabase_client.dart
 import 'package:supabase_flutter/supabase_flutter.dart';
-import 'package:magiosoft_mobile/env.dart';
+import '../../../env/env.dart';
 
 class SB {
   static Future<void> init() async {
@@ -14,5 +14,5 @@ class SB {
     );
   }
 
-  static SupabaseClient get i => Supabase.instance.client;
+  SupabaseClient get client => Supabase.instance.client;
 }

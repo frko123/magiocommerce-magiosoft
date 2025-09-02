@@ -12,13 +12,7 @@ class SettingsPage extends StatelessWidget {
 
   final bool useDarkThemeForPage; // if you keep page-level theme toggles
   SettingsPage({super.key, this.useDarkThemeForPage = false}) {
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      // If you keep per-page overlay style (optional)
-      SystemChrome.setSystemUIOverlayStyle(
-        useDarkThemeForPage
-            ? SystemUiOverlayStyle.light
-            : SystemUiOverlayStyle.dark,
-      );
+    WidgetsBinding.instance.addPostFrameCallback((_) {      
     });
   }
 

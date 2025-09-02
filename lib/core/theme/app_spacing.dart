@@ -4,6 +4,7 @@ import '../constants/app_constants.dart';
 
 class AppSpacing {
   // Padding constants
+  static const double xxsmall = AppConstants.xxsmall;
   static const double xsmall = AppConstants.xsmall;
   static const double small = AppConstants.small;
   static const double medium = AppConstants.medium;
